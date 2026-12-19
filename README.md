@@ -66,7 +66,8 @@
 
 ### Systems & Performance
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![uv](https://img.shields.io/badge/uv-DE5FE9?style=for-the-badge&logo=python&logoColor=white)
+![Podman](https://img.shields.io/badge/Podman-892CA0?style=for-the-badge&logo=podman&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
 ![gRPC](https://img.shields.io/badge/gRPC-0096D6?style=for-the-badge&logo=grpc&logoColor=white)
 
@@ -219,30 +220,28 @@
 
 ## 🎯 Current Focus
 
-```mermaid
-mindmap
-  root((Current Focus))
-    Quant C++ Engine
-      Lock-free orderbook
-      Stochastic calculus
-      AAD Greeks
-      nanobind bindings
-    Quant Python Stack
-      Purged CV
-      Meta-labeling
-      ONNX export
-      nanobind bridge
-    ML Engineering
-      Feature store
-      Model serving
-      Drift monitoring
-      Distributed training
-    Competitive Programming
-      Binary search
-      Segment tree
-      Monotonic stack
-      DP optimization
-```
+<div align="center">
+
+| 🎯 **Quant C++ Engine** | 🐍 **Quant Python Stack** |
+|:---:|:---:|
+| Lock-free orderbook | Purged CV / Combinatorial Purged KFold |
+| Stochastic calculus (Euler-Maruyama, Milstein) | Meta-labeling & Triple-barrier labeling |
+| AAD Greeks (Adept) | Kelly sizing & bet sizing |
+| nanobind bindings (zero-copy) | nanobind bridge & ONNX export |
+| Market microstructure (Avellaneda-Stoikov) | XGBoost/LightGBM + SHAP |
+
+| 🤖 **ML Engineering** | ⚡ **Competitive Programming** |
+|:---:|:---:|
+| Feature store (Feast / custom) | Binary search / Two pointers |
+| Model serving (ONNX Runtime, Triton) | Segment tree / Fenwick tree |
+| Drift monitoring (PSI/KS, drift detection) | Monotonic stack / queue |
+| Distributed training (DDP, FSDP) | DP optimization / Graph algorithms |
+
+</div>
+
+---
+
+## ⚡ Tooling Update
 
 ---
 
