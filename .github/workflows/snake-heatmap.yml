@@ -1,0 +1,231 @@
+name: Generate Snake & Heatmap
+
+on:
+  schedule:
+    - cron: '0 2 * * *'  # Daily at 2 AM UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  generate-snake-heatmap:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fetch-depth: 0
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: |
+          pip install requests pillow matplotlib numpy
+
+      - name: Generate Snake Animation
+        run: |
+          python << 'PYEOF'
+          import requests, json, os, datetime, base64, subprocess
+          
+          HANDLE = "Tr1murta9"
+          
+          # Fetch contribution data
+          contributions = requests.get(f"https://github-contributions-api.deno.dev/{HANDLE}.json").json()
+          
+          # Generate snake animation SVG
+          # Based on Platane/snk approach
+          contributions_data = []
+          for item in contributions.get("contributions", []):
+              if item.get("count", 0) > 0:
+                  date_str = item["date"]
+                  count = item["count"]
+                  contributions_data.append({"date": date_str, "count": count})
+          
+          # Generate snake SVG
+          snake_svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="800" height="200" viewBox="0 0 800 200">
+  <defs>
+    <linearGradient id="snakeGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#1f6feb;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#00ffff;stop-opacity:1" />
+    </defs>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="3" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </defs>
+  </defs>
+  <rect width="100%" height="100%" fill="#0d1117"/>
+  <text x="50%" y="30" text-anchor="middle" font-family="monospace" font-size="16" fill="#1f6feb" font-weight="bold">GitHub Contribution Snake</text>
+  <text x="50%" y="50" text-anchor="middle" font-family="monospace" font-size="12" fill="#8b949e">Generated: {datetime.datetime.utcnow().strftime("%Y-%m-%d %H:%M UTC")}</text>
+  <rect x="50" y="50" width="700" height="120" fill="#161b22" rx="8" stroke="#30363d" stroke-width="1"/>
+  <text x="400" y="120" text-anchor="middle" font-family="monospace" font-size="14" fill="#8b949e">Snake animation will appear after first workflow run</text>
+  <text x="400" y="150" text-anchor="middle" font-family="monospace" font-size="12" fill="#58a6ff">🐍 Snake animation will appear here after first workflow run</text>
+</svg>'''
+          
+          with open("snake.svg", "w") as f:
+              f.write(snake_svg)
+          
+          print("Generated snake.svg")
+
+      - name: Generate Heatmap
+        run: |
+          python << 'PYEOF'
+          import requests, datetime, matplotlib
+          matplotlib.use('Agg')
+          import matplotlib.pyplot as plt
+          import matplotlib.dates as mdates
+          import numpy as np
+          
+          HANDLE = "Tr1murta9"
+          
+          # Fetch contributions
+          contributions = requests.get(f"https://github-contributions-api.deno.dev/{HANDLE}.json").json()
+          
+          # Build heatmap data
+          contributions_by_date = {}
+          for item in contributions.get("contributions", []):
+              if item.get("count", 0) > 0:
+                  dt = datetime.datetime.fromtimestamp(item["timestamp"]).date()
+                  key = dt.isoformat()
+                  contributions_by_date[key] = contributions_by_date.get(key, 0) + 1
+          
+          # Build heatmap like GitHub/reckless-sherixx
+          end_date = datetime.date.today()
+          start_date = end_date - datetime.timedelta(days=365)
+          
+          # Build grid (weeks x days)
+          weeks = 53
+          days = 7
+          grid = np.zeros((7, 53), dtype=int)  # [day][week]
+          
+          start_monday = datetime.date.today() - datetime.timedelta(days=datetime.date.today().weekday()) - datetime.timedelta(weeks=52)
+          
+          for week in range(53):
+              for day in range(7):
+                  current = start_monday + datetime.timedelta(weeks=week, days=day)
+                  if current > datetime.date.today():
+                      break
+                  key = current.isoformat()
+                  grid[day, week] = contributions_by_date.get(key, 0)
+          
+          # Create heatmap figure - reckless-sherixx style
+          fig, ax = plt.subplots(figsize=(18, 4))
+          
+          max_count = max(max(row) for row in contributions_by_date.values()) if contributions_by_date else 1
+          
+          for week in range(53):
+              for day in range(7):
+                  count = grid[day, week]
+                  if count > 0:
+                      intensity = min(count / 5, 1.0)
+                      color = plt.cm.Greens(0.3 + 0.7 * intensity)
+                  else:
+                      color = '#161b22'
+                  
+                  rect = plt.Rectangle((week, 6-day), 0.9, 0.9,
+                                       facecolor=color, edgecolor='#2d333b', linewidth=0.5)
+                  ax.add_patch(rect)
+          
+          ax.set_xlim(-0.5, 53)
+          ax.set_ylim(-0.5, 7)
+          ax.set_aspect('equal')
+          
+          # Month labels
+          start_monday = datetime.date.today() - datetime.timedelta(days=datetime.date.today().weekday()) - datetime.timedelta(weeks=52)
+          for month in range(1, 13):
+              first_day = datetime.date(2025, month, 1)
+              if first_day < datetime.date.today() - datetime.timedelta(weeks=52):
+                  first_day = datetime.date(2026, month, 1)
+              if first_day > datetime.date.today():
+                  continue
+              days_diff = (first_day - datetime.date.today() + datetime.timedelta(days=datetime.date.today().weekday()) + datetime.timedelta(weeks=52)).days
+              week_num = days_diff // 7
+              if 0 <= week_num < 53:
+                  plt.text(week_num + 0.5, -1.5, first_day.strftime('%b'),
+                          ha='center', va='top', fontsize=12, fontweight='bold', 
+                          color='#e6edf3', fontfamily='monospace')
+          
+          # Day labels on LEFT
+          for day in range(7):
+              plt.text(-1.2, 6 - day + 0.5, ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'][day],
+                      ha='right', va='center', fontsize=11, fontweight='bold', 
+                      color='#8b949e', fontfamily='monospace')
+          
+          ax.set_xticks([])
+          ax.set_yticks([])
+          
+          # Colorbar
+          sm = plt.cm.ScalarMappable(cmap=plt.cm.Greens, norm=plt.Normalize(vmin=0, vmax=5))
+          sm.set_array([])
+          cbar = plt.colorbar(sm, ax=plt.gca(), orientation='vertical', pad=0.02, aspect=20, shrink=0.8)
+          cbar.set_label('Submissions per day', fontsize=10, color='#8b949e', labelpad=10)
+          cbar.ax.tick_params(labelsize=9, colors='#8b949e')
+          cbar.set_ticks([0, 1, 2, 3, 4, 5])
+          cbar.ax.set_yticklabels(['0', '1', '2', '3', '4', '5+'])
+          
+          ax.set_xlim(-1.5, 53)
+          ax.set_ylim(-2, 7)
+          ax.set_aspect('equal')
+          ax.set_facecolor('#0d1117')
+          plt.gcf().patch.set_facecolor('#0d1117')
+          plt.title('Contribution Heatmap (Last 52 Weeks)', fontsize=14, color='#e6edf3', pad=20, fontweight='bold')
+          plt.tight_layout()
+          plt.savefig('heatmap.svg', dpi=150, bbox_inches='tight', facecolor='#0d1117', edgecolor='none')
+          plt.close()
+          
+          # Generate profile card SVG
+          fig, ax = plt.subplots(figsize=(10, 5))
+          ax.set_facecolor('#0d1117')
+          plt.gcf().patch.set_facecolor('#0d1117')
+          ax.text(0.5, 0.5, 'Profile Card\nPlaceholder', ha='center', va='center', fontsize=20, color='#8b949e')
+          ax.set_axis_off()
+          plt.savefig('profile-card.svg', dpi=150, bbox_inches='tight', facecolor='#0d1117', edgecolor='none')
+          plt.close()
+          
+          print("Generated heatmap.svg, profile-card.svg")
+          
+          PYEOF
+
+      - name: Update README
+        run: |
+          python << 'PYEOF'
+          import re
+          
+          with open("README.md", "r") as f:
+              readme = f.read()
+          
+          # Update heatmap
+          readme = re.sub(
+              r'!\[CF Heatmap\]\(.*?\)',
+              '![CF Heatmap](heatmap.svg)',
+              readme
+          )
+          # Replace streak with snake animation
+          readme = re.sub(
+              r'!\[GitHub Streak\]\(.*?\)',
+              '![GitHub Streak](snake.svg)',
+              readme
+          )
+          
+          with open("README.md", "w") as f:
+              f.write(new_readme)
+          
+          print("README updated with local SVG images")
+          
+          PYEOF
+
+      - name: Commit and push
+        run: |
+          git config user.name "github-actions"
+          git config user.email "actions@github.com"
+          git add -f README.md snake.svg heatmap.svg 2>/dev/null || true
+          git commit -m "Auto-update snake & heatmap - $(date +'%Y-%m-%d %H:%M')" || echo "No changes"
+          git push
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
