@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=1,2,3,4,5&height=120&section=header&text=Tanmaya%20Nayak&fontSize=40&fontColor=fff&animation=fadeIn&fontAlignY=35" alt="Header" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=1,2,3,4,5&height=120&section=header&text=Sai%20Tanmaya%20Nayak&fontSize=40&fontColor=fff&animation=fadeIn&fontAlignY=35" alt="Header" />
 </p>
 
 ---
@@ -24,6 +24,10 @@
 ---
 
 ## 👋 About Me
+
+### 👤 **Sai Tanmaya Nayak**
+
+> **"Consistency > Intensity. 1 problem daily > 10 problems weekly."**
 
 <table>
   <tr>
@@ -44,6 +48,8 @@
     </td>
   </tr>
 </table>
+
+> 💡 **Note for GitHub Hover Card:** The hover card that appears when someone hovers over your profile picture is controlled by your **GitHub Profile Settings** (Settings → Profile), not this README. To customize what appears on hover, go to **Settings → Profile** and update your **Name**, **Bio**, **Location**, and **Company** fields.
 
 ---
 
