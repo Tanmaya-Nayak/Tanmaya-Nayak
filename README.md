@@ -1,102 +1,311 @@
+<!-- 
+  ████████╗ ██████╗ ██████╗ ███████╗███████╗████████╗
+  ╚══██╔══╝██╔═══██╗██╔══██╗██╔════╝██╔════╝╚══██╔══╝
+     ██║   ██║   ██║██████╔╝█████╗  ███████╗   ██║   
+     ██║   ██║   ██║██╔══██╗██╔══╝  ╚════██║   ██║   
+     ██║   ╚██████╔╝██║  ██║███████╗███████║   ██║   
+     ╚═╝    ╚═════╝ ╚═╝  ╚═╝╚══════╝╚══════╝   ╚═╝   
+-->
+
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=1F6FEB&center=true&vCenter=true&width=600&lines=Quant+Developer+%7C+ML+Engineer;Systems+Programmer+%7C+Competitive+Coder;Building+Low-Latency+Systems+%7C+ML+Infra" alt="Typing SVG" />
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=1,2,3,4,5&height=120&section=header&text=Tanmaya%20Nayak&fontSize=40&fontColor=fff&animation=twinkling&fontAlignY=35" alt="Header" />
+</p>
+
+---
+
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=16&duration=2000&pause=1000&color=1F6FEB&center=true&vCenter=true&width=500&lines=Quant+Developer+%7C+ML+Engineer;Low-Latency+Systems+%7C+ML+Infra;Competitive+Programmer+%7C+Open+Source" alt="Subtitle" />
+</p>
+
+---
+
+## 👋 About Me
+
+<table>
+  <tr>
+    <td width="60%">
+      <h3>🚀 Quant Developer | ML Engineer | Systems Programmer</h3>
+      <p>
+        Building <b>low-latency trading systems</b> and <b>ML infrastructure</b> at the intersection of quantitative finance and machine learning. 
+        Passionate about <b>high-performance computing</b>, <b>market microstructure</b>, and <b>scalable ML pipelines</b>.
+      </p>
+      <p>
+        🎯 <b>Currently:</b> Building <a href="https://github.com/Tanmaya-Nayak/Quant-Cpp-Engine">Quant-Cpp-Engine</a> — Lock-free orderbook, stochastic calculus, nanobind bindings<br>
+        🎯 <b>Currently:</b> Building <a href="https://github.com/Tanmaya-Nayak/Quant-Python-Stack">Quant-Python-Stack</a> — Purged CV, Triple-barrier, Kelly sizing, nanobind, ONNX<br>
+        🎯 <b>Practicing:</b> <a href="https://github.com/Tanmaya-Nayak/Xstream_Competitive-Programming">Codeforces</a> — Quant-relevant algorithms (Target: 2000+)
+      </p>
+    </td>
+    <td width="40%" valign="top">
+      <img src="https://github-readme-stats.vercel.app/api?username=Tanmaya-Nayak&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true&rank_icon=github" alt="GitHub Stats" />
+    </td>
+  </tr>
+</table>
+
+---
+
+## 🛠️ Tech Stack
+
 <div align="center">
 
-# Hey, I'm Sai 👋
+### Languages
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![CUDA](https://img.shields.io/badge/CUDA-76B900?style=for-the-badge&logo=nvidia&logoColor=white)
 
-**Competitive Programmer | C / C++ / Python**
+### Systems & Performance
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![gRPC](https://img.shields.io/badge/gRPC-0096D6?style=for-the-badge&logo=grpc&logoColor=white)
 
-**Targeting Quant / HFT | Open to FAANG & Product Companies**
+### ML & Data
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![ONNX](https://img.shields.io/badge/ONNX-005CED?style=for-the-badge&logo=onnx&logoColor=white)
+![Polars](https://img.shields.io/badge/Polars-E6522C?style=for-the-badge&logo=polars&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![XGBoost](https://img.shields.io/badge/XGBoost-E25232?style=for-the-badge&logo=xgboost&logoColor=white)
 
-KIIT Bhubaneswar
+### ML Ops & Infra
+![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white)
+![DVC](https://img.shields.io/badge/DVC-864CDE?style=for-the-badge&logo=dvc&logoColor=white)
+![Airflow](https://img.shields.io/badge/Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white)
+![Kubeflow](https://img.shields.io/badge/Kubeflow-0078D4?style=for-the-badge&logo=kubeflow&logoColor=white)
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
+
+### Tools & CI/CD
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![CMake](https://img.shields.io/badge/CMake-064F8C?style=for-the-badge&logo=cmake&logoColor=white)
+![Bazel](https://img.shields.io/badge/Bazel-0288D1?style=for-the-badge&logo=bazel&logoColor=white)
+![Bazel](https://img.shields.io/badge/Bazel-0288D1?style=for-the-badge&logo=bazel&logoColor=white)
+![Vim](https://img.shields.io/badge/Vim-019733?style=for-the-badge&logo=vim&logoColor=white)
 
 </div>
 
 ---
 
-## 🏆 Competitive Programming
+## 📊 GitHub Analytics
 
 <div align="center">
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=Tanmaya-Nayak&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true&rank_icon=github&custom_title=GitHub%20Stats" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tanmaya-Nayak&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&custom_title=Top%20Languages" />
+</div>
 
-[![Codeforces](https://img.shields.io/badge/Codeforces-Tr1murta9-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white)](https://codeforces.com/profile/Tr1murta9)
-[![AtCoder](https://img.shields.io/badge/AtCoder-Tr1murta9-000000?style=for-the-badge&logo=atcoder&logoColor=white)](https://atcoder.jp/users/Tr1murta9)
-[![LeetCode](https://img.shields.io/badge/LeetCode-Tr1murta9-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/Tr1murta9/)
-[![HackerRank](https://img.shields.io/badge/HackerRank-trimurta19-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white)](https://www.hackerrank.com/profile/trimurta19)
+<div align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Tanmaya-Nayak&theme=tokyonight&hide_border=true&date_format=M%20j%2C%20Y&fire=E6522C&ring=1F6FEB&currStreakLabel=Current%20Streak&sideNums=fff&sideLabels=fff&currStreakNum=fff" alt="GitHub Streak" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Tanmaya-Nayak&theme=tokyo-night&hide_border=true&area=true&color=1F6FEB&point=FFFFFF&line=1F6FEB" alt="Contribution Graph" width="400" />
+</div>
+
+---
+
+## 🏆 Codeforces Profile
+
+<div align="center">
+  
+| Metric | Value |
+|--------|-------|
+| **Handle** | [`Tr1murta9`](https://codeforces.com/profile/Tr1murta9) |
+| **Current Rating** | ![Rating](https://img.shields.io/badge/917-newbie-gray) |
+| **Peak Rating** | ![Peak](https://img.shields.io/badge/917_peak-newbie-gray) |
+| **Problems Solved** | ~120+ unique OK |
+| **Contests** | 4 (1 Div 2, 1 Edu, 2 Div 3) |
 
 </div>
 
 <div align="center">
 
-[![Codeforces Stats](https://codeforces-readme-stats.vercel.app/api/badge?handle=Tr1murta9&style=for-the-badge)](https://codeforces.com/profile/Tr1murta9)
+| Rating Progress | Activity Heatmap |
+|:---:|:---:|
+| <img src="https://raw.githubusercontent.com/Tanmaya-Nayak/Xstream_Competitive-Programming/main/rating_chart.png" width="400" alt="Rating Progress"> | <img src="https://raw.githubusercontent.com/Tanmaya-Nayak/Xstream_Competitive-Programming/main/heatmap.png" width="600" alt="Activity Heatmap"> |
+
+*Auto-updated every 6 hours via GitHub Actions*
 
 </div>
 
 ---
 
-## 🛣️ Roadmap — Red Coder in 1 Year
+## 🚀 Featured Projects
 
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🚀 <a href="https://github.com/Tanmaya-Nayak/Quant-Cpp-Engine">Quant-Cpp-Engine</a></h3>
+      <p><b>Low-latency C++ systems for quantitative finance</b></p>
+      <ul>
+        <li>🔓 <b>Lock-free orderbook</b> — MPSC ring buffer, hazard pointers, < 50ns/order</li>
+        <li>📐 <b>Stochastic calculus</b> — Euler-Maruyama, Milstein, Heston MC, Adept AAD Greeks</li>
+        <li>⚡ <b>SIMD optimization</b> — AVX2/AVX-512 intrinsics, Highway, Eigen integration</li>
+        <li>🔗 <b>nanobind bindings</b> — Zero-copy NumPy ↔ C++, zero-GIL overhead</li>
+        <li>📊 <b>Market microstructure</b> — Avellaneda-Stoikov, adverse selection, queue position</li>
+      </ul>
+      <p><code>C++20</code> <code>Eigen</code> <code>Adept</code> <code>nanobind</code> <code>CMake</code> <code>ASan/TSan</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🐍 <a href="https://github.com/Tanmaya-Nayak/Quant-Python-Stack">Quant-Python-Stack</a></h3>
+      <p><b>Production-grade quant ML pipeline</b></p>
+      <ul>
+        <li>📊 <b>Purged CV</b> — Combinatorial Purged KFold, Embargo, Walk-forward</li>
+        <li>🎯 <b>Meta-labeling</b> — Triple-barrier, Kelly sizing, bet sizing</li>
+        <li>🚀 <b>XGBoost/LightGBM</b> — Native API, SHAP, early stopping</li>
+        <li>🔗 <b>nanobind bridge</b> — Zero-copy NumPy ↔ C++, ONNX export</li>
+        <li>📊 <b>MLOps</b> — MLflow, drift monitoring (PSI/KS), feature store, ONNX export</li>
+      </ul>
+      <p><code>Polars</code> <code>numba</code> <code>XGBoost</code> <code>MLflow</code> <code>ONNX</code> <code>nanobind</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <h3>🏆 <a href="https://github.com/Tanmaya-Nayak/Xstream_Competitive-Programming">Xstream_Competitive-Programming</a></h3>
+      <p><b>Codeforces practice for quant interviews</b></p>
+      <ul>
+        <li>🏆 <b>Auto-updating heatmap & rating chart</b> — GitHub Actions every 6h</li>
+        <li>📊 <b>~120+ problems solved</b> — Quant-relevant topics only</li>
+        <li>🎯 <b>Topics:</b> Binary search, sliding window, monotonic stack, segment tree, DP, graphs</li>
+        <li>📈 <b>Auto-updating visuals</b> — Heatmap, rating chart, streak</li>
+      </ul>
+      <p><code>C++17</code> <code>Codeforces</code> <code>GitHub Actions</code></p>
+    </td>
+    <td valign="top">
+      <h3>🔬 <a href="https://github.com/Tanmaya-Nayak/QuantLens">QuantLens</a></h3>
+      <p><b>End-to-end backtesting & research platform</b></p>
+      <ul>
+        <li>📊 <b>Event-driven backtester</b> — C++ core, Python API</li>
+        <li>📊 <b>Purged CV & walk-forward</b> — Leakage-free validation</li>
+        <li>📊 <b>Risk metrics</b> — Sharpe, PSR, max DD, VaR, Greeks</li>
+        <li>📊 <b>Execution sim</b> — Slippage, latency, queue position</li>
+      </ul>
+      <p><code>C++20</code> <code>Python</code> <code>nanobind</code> <code>Polars</code> <code>ONNX</code></p>
+    </td>
+  </tr>
+</table>
+
+---
+
+## 📈 Activity & Contributions
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Tanmaya-Nayak&theme=tokyo-night&hide_border=true&area=true&color=1F6FEB&point=FFFFFF&line=1F6FEB&area_color=1F6FEB22" alt="Activity Graph" width="90%" />
+</div>
+
+---
+
+## 🌐 Connect With Me
+
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/tanmaya-nayak)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Tanmaya-Nayak)
+[![Codeforces](https://img.shields.io/badge/Codeforces-1F6FEB?style=for-the-badge&logo=codeforces&logoColor=white)](https://codeforces.com/profile/Tr1murta9)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tanmaya.nayak@email.com)
+[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/tanmaya_nayak)
+
+</div>
+
+---
+
+## 🎯 Current Focus
+
+```mermaid
+mindmap
+  root((Current Focus))
+    Quant C++ Engine
+      Lock-free orderbook
+      Stochastic calculus
+      AAD Greeks
+      nanobind bindings
+    Quant Python Stack
+      Purged CV
+      Meta-labeling
+      ONNX export
+      nanobind bridge
+    ML Engineering
+      Feature store
+      Model serving
+      Drift monitoring
+      Distributed training
+    Competitive Programming
+      Binary search
+      Segment tree
+      Monotonic stack
+      DP optimization
 ```
-Phase 1  [Month 1-2]  → STL Mastery + CF 800-1000
-Phase 2  [Month 3-4]  → CF 1000-1400 + AtCoder ABC
-Phase 3  [Month 5-6]  → CF 1400-1600 + Core DSA
-Phase 4  [Month 7-9]  → CF 1600-1900 + Advanced Topics
-Phase 5  [Month 10-12]→ CF 1900-2100+ + Projects
-```
 
 ---
 
-## ⚙️ Tech Stack
+## 🎓 Education & Background
 
-**Languages**
-
-![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-
-**Tools & OS**
-
-![Linux](https://img.shields.io/badge/Arch_Linux-1793D1?style=flat-square&logo=archlinux&logoColor=white)
-![Neovim](https://img.shields.io/badge/Neovim-57A143?style=flat-square&logo=neovim&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-
-**DSA & CS Fundamentals** _(building during prep)_
-
-![Arrays](https://img.shields.io/badge/Arrays_%26_Strings-grey?style=flat-square)
-![Trees](https://img.shields.io/badge/Trees_%26_Graphs-grey?style=flat-square)
-![DP](https://img.shields.io/badge/Dynamic_Programming-grey?style=flat-square)
-![Segment Trees](https://img.shields.io/badge/Segment_Trees-grey?style=flat-square)
-![Binary Search](https://img.shields.io/badge/Binary_Search-grey?style=flat-square)
-![Graph Algorithms](https://img.shields.io/badge/Graph_Algorithms-grey?style=flat-square)
-
-**Mathematics** _(revisiting for Quant/HFT)_
-
-![Probability](https://img.shields.io/badge/Probability_%26_Statistics-grey?style=flat-square)
-![Linear Algebra](https://img.shields.io/badge/Linear_Algebra-grey?style=flat-square)
-![Calculus](https://img.shields.io/badge/Calculus-grey?style=flat-square)
-![Discrete Math](https://img.shields.io/badge/Discrete_Mathematics-grey?style=flat-square)
-![Number Theory](https://img.shields.io/badge/Number_Theory-grey?style=flat-square)
-![Combinatorics](https://img.shields.io/badge/Combinatorics-grey?style=flat-square)
+- **B.Tech CSE (AI & ML)** — 3rd Year
+- **Focus:** Systems Programming, Machine Learning, Quantitative Finance
+- **Certifications:** NVIDIA CUDA, AWS ML Specialty (in progress)
 
 ---
 
-## 📁 Repositories
+## 💡 Philosophy
 
-| Repo                                                                                                | Description                                        |
-| --------------------------------------------------------------------------------------------------- | -------------------------------------------------- |
-| [Xstream_Competitive-Programming](https://github.com/Tanmaya-Nayak/Xstream_Competitive-Programming) | CF, AtCoder, LeetCode solutions                    |
-| [Learn_C](https://github.com/Tanmaya-Nayak/Learn_C)                                                 | C fundamentals — arrays, linked list, stack, queue |
-| [Learn_Cpp](https://github.com/Tanmaya-Nayak/Learn_Cpp)                                             | C++ fundamentals — STL, OOP, templates             |
+> **"Consistency > Intensity. 1 problem daily > 10 problems weekly."**
+
+> **"Build systems that are fast, correct, and maintainable. In that order."**
+
+> **"The best code is the code you don't have to write — but when you do, make it fast, correct, and observable."**
 
 ---
 
 <div align="center">
-
-![GitHub Stats](https://github-readme-stats-sigma-five.vercel.app/api?username=Tanmaya-Nayak&show_icons=true&theme=tokyonight&hide_border=true)
-
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Tanmaya-Nayak&theme=tokyonight&hide_border=true)
-
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=1,2,3,4,5&height=100&section=footer" alt="Footer" />
 </div>
 
 ---
 
 <div align="center">
-<i>Consistency beats talent. One problem at a time.</i>
+  <sub>Last updated: $(date -u +"%Y-%m-%d") • Built with ❤️ using GitHub Actions • Inspired by the open source community</sub>
 </div>
+
+---
+
+<details>
+<summary><b>📋 Full Tech Stack Details</b></summary>
+
+### Core Languages
+| Language | Proficiency | Use Case |
+|----------|-------------|----------|
+| C++20 | Expert | Low-latency systems, HFT, nanobind bindings |
+| Python | Expert | ML pipelines, research, data analysis, MLOps |
+| Rust | Intermediate | Systems programming, async runtimes |
+| CUDA C++ | Intermediate | GPU acceleration, kernel optimization |
+
+### Libraries & Frameworks
+| Category | Technologies |
+|----------|--------------|
+| Linear Algebra | Eigen, BLAS/LAPACK, MKL, cuBLAS |
+| ML Frameworks | PyTorch, TensorFlow, XGBoost, LightGBM, scikit-learn |
+| Data Processing | Polars, NumPy, Pandas, PyArrow, DuckDB |
+| MLOps | MLflow, DVC, Airflow, Feast, Kubeflow, ONNX Runtime |
+| Observability | Prometheus, Grafana, OpenTelemetry, Jaeger |
+
+### Certifications & Learning
+- [ ] NVIDIA CUDA Certification
+- [ ] AWS ML Specialty
+- [ ] CKA (Certified Kubernetes Administrator)
+- [x] Codeforces Specialist (target: Expert)
+
+</details>
+
+---
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Tanmaya-Nayak&color=1F6FEB&style=for-the-badge&label=Profile+Views" alt="Profile Views" />
+</p>
+
+---
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=1,2,3,4,5&height=100&section=footer" alt="Footer" />
+</p>
