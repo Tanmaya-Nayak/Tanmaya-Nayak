@@ -122,6 +122,29 @@
 
 ---
 
+## 🐍 Snake Eating Streak
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/Tanmaya-Nayak/Tanmaya-Nayak/output/github-contribution-grid-snake.svg" alt="Snake eating streak" />
+</div>
+
+---
+
+## 🎯 Profile Laser
+
+<div align="center">
+  <img src="https://github.com/Tanmaya-Nayak.png" alt="Profile" width="150" style="border-radius:50%; animation: laser 2s ease-in-out infinite alternate; filter: drop-shadow(0 0 10px #1f6feb) drop-shadow(0 0 20px #1f6feb) drop-shadow(0 0 30px #1f6feb);" />
+  <br>
+  <sub>🔥 Laser scanning...</sub>
+</div>
+
+<style>
+@keyframes laser {
+  0% { filter: drop-shadow(0 0 5px #1f6feb) drop-shadow(0 0 10px #1f6feb); transform: scale(1); }
+  100% { filter: drop-shadow(0 0 20px #1f6feb) drop-shadow(0 0 40px #1f6feb) drop-shadow(0 0 60px #00ffff); transform: scale(1.02); }
+}
+</style>
+
 ## 🏆 Codeforces Profile
 
 <div align="center">
