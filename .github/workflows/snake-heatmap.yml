@@ -43,20 +43,21 @@ jobs:
               readme = f.read()
           
           # Update dynamic badges with external services (no local files)
+          # Match HTML img tags with alt="Activity Heatmap" or "Rating Progress"
           new_readme = re.sub(
-              r'!\[Activity Heatmap\]\(.*?\)',
-              '![Activity Heatmap](https://ghchart.rshah.org/Tr1murta9)',
+              r'<img src="[^"]*" width="600" alt="Activity Heatmap">',
+              '<img src="https://ghchart.rshah.org/Tr1murta9" width="600" alt="Activity Heatmap">',
               readme
           )
           new_readme = re.sub(
-              r'!\[Rating Progress\]\(.*?\)',
-              '![Rating Progress](https://cf.vercel.app/api?username=Tr1murta9&theme=dark)',
-              readme
+              r'<img src="[^"]*" width="400" alt="Rating Progress">',
+              '<img src="https://cf.vercel.app/api?username=Tr1murta9&theme=dark" width="400" alt="Rating Progress">',
+              new_readme
           )
           new_readme = re.sub(
-              r'!\[CF Streak\]\(.*?\)',
-              '![CF Streak](https://cf.vercel.app/streak?username=Tr1murta9)',
-              readme
+              r'<img src="[^"]*" width="150" alt="CF Streak">',
+              '<img src="https://cf.vercel.app/streak?username=Tr1murta9" width="150" alt="CF Streak">',
+              new_readme
           )
           
           with open("README.md", "w") as f:
