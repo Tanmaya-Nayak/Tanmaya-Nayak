@@ -122,14 +122,6 @@
 
 ---
 
-## 🐍 Snake Eating Streak
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/Tanmaya-Nayak/Tanmaya-Nayak/main/snake.svg" alt="Snake eating streak" width="800" />
-</div>
-
----
-
 ## 🎯 Profile Laser
 
 <div align="center">
