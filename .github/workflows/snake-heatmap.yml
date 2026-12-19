@@ -17,17 +17,23 @@ jobs:
           token: ${{ secrets.GITHUB_TOKEN }}
           fetch-depth: 0
 
-      - name: Setup Python
-        uses: actions/setup-python@v5
+      - name: Generate Snake Animation
+        uses: Platane/snk@v3
         with:
-          python-version: '3.11'
+          github_user_name: Tr1murta9
+          outputs: |
+            dist/github-contribution-grid-snake.svg
+            dist/github-contribution-grid-snake-dark.svg
 
-      - name: Install dependencies
+      - name: Generate Heatmap & Rating Chart
+        uses: actions/checkout@v4
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fetch-depth: 0
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          pip install requests pillow matplotlib numpy
-
-      - name: Generate Snake & Heatmap
-        run: python .github/scripts/generate_assets.py
+          python .github/scripts/generate_assets.py
 
       - name: Commit and push
         run: |
