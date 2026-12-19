@@ -33,7 +33,7 @@ jobs:
         run: |
           git config user.name "github-actions"
           git config user.email "actions@github.com"
-          git add -f README.md snake.svg heatmap.svg 2>/dev/null || true
+          git add -f README.md snake.svg heatmap.svg rating_chart.png cf_data.json 2>/dev/null || true
           git commit -m "Auto-update snake & heatmap - $(date +'%Y-%m-%d %H:%M')" || echo "No changes"
           git push
         env:
