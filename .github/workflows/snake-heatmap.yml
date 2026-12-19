@@ -1,16 +1,8 @@
-# Updated workflow
-# Updated workflow
-# Updated workflow
-# Updated workflow
-# Updated workflow
-# Updated workflow
-# Updated workflow
-# Updated workflow
 name: Generate Snake & Heatmap
 
 on:
   schedule:
-    - cron: '0 2 * * *'  # Daily at 2 AM UTC
+    - cron: '0 2 * * *'
   workflow_dispatch:
 
 permissions:
@@ -33,15 +25,10 @@ jobs:
             dist/github-contribution-grid-snake.svg
             dist/github-contribution-grid-snake-dark.svg
 
-      - name: Generate Heatmap & Rating Chart
-        uses: actions/checkout@v4
-        with:
-          token: ${{ secrets.GITHUB_TOKEN }}
-          fetch-depth: 0
+      - name: Generate Heatmap and Rating Chart
+        run: python .github/scripts/generate_assets.py
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: |
-          python .github/scripts/generate_assets.py
 
       - name: Commit and push
         run: |
