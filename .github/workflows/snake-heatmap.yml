@@ -27,8 +27,7 @@ jobs:
           pip install requests pillow matplotlib numpy
 
       - name: Generate CF Stats (local only, no commit)
-        run: |
-          python .github/scripts/generate_assets.py
+        run: python .github/scripts/generate_assets.py
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
@@ -45,13 +44,13 @@ jobs:
           
           # Update dynamic badges with external services (no local files)
           new_readme = re.sub(
-              r'!\[CF Heatmap\]\(.*?\)',
-              '![CF Heatmap](https://ghchart.rshah.org/Tr1murta9)',
+              r'!\[Activity Heatmap\]\(.*?\)',
+              '![Activity Heatmap](https://ghchart.rshah.org/Tr1murta9)',
               readme
           )
           new_readme = re.sub(
-              r'!\[Codeforces Stats\]\(.*?\)',
-              '![Codeforces Stats](https://cf.vercel.app/api?username=Tr1murta9&theme=dark)',
+              r'!\[Rating Progress\]\(.*?\)',
+              '![Rating Progress](https://cf.vercel.app/api?username=Tr1murta9&theme=dark)',
               readme
           )
           new_readme = re.sub(
