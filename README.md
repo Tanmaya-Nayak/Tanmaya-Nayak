@@ -163,11 +163,12 @@
 
 | Rating Progress | Activity Heatmap |
 |:---:|:---:|
-| <img src="https://cf.vercel.app/api?username=Tr1murta9&theme=dark" width="400" alt="Rating Progress"> | <img src="https://ghchart.rshah.org/Tr1murta9" width="600" alt="Activity Heatmap"> |
+| <a href="https://codeforces.com/profile/Tr1murta9"><img src="https://codeforces-readme-stats.vercel.app/api/card?username=Tr1murta9&theme=tokyonight" width="400" alt="Codeforces Rating Progress"></a> | <a href="https://codeforces.com/profile/Tr1murta9"><img src="heatmap.svg" width="600" alt="Codeforces Activity Heatmap"></a> |
 
-*Auto-updated every 6 hours via GitHub Actions*
+*Rating card from codeforces-readme-stats | Heatmap auto-generated every 6h via GitHub Actions*
 
 </div>
+
 
 ---
 

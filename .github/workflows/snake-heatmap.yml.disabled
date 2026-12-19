@@ -1,0 +1,78 @@
+name: Generate CF Stats
+
+on:
+  schedule:
+    - cron: '0 2 * * *'  # Daily at 2 AM UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  generate-cf-stats:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fetch-depth: 0
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: |
+          pip install requests pillow matplotlib numpy
+
+      - name: Generate CF Stats (local only, no commit)
+        run: python .github/scripts/generate_assets.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Update README with external badges
+        run: |
+          python << 'PYEOF'
+          import json, re, datetime
+          
+          with open("cf_data.json") as f:
+              data = json.load(f)
+          
+          with open("README.md", "r") as f:
+              readme = f.read()
+          
+          # Update dynamic badges with external services (no local files)
+          # Match HTML img tags with alt="Activity Heatmap" or "Rating Progress"
+          new_readme = re.sub(
+              r'<img src="[^"]*" width="600" alt="Activity Heatmap">',
+              '<img src="https://ghchart.rshah.org/Tr1murta9" width="600" alt="Activity Heatmap">',
+              readme
+          )
+          new_readme = re.sub(
+              r'<img src="[^"]*" width="400" alt="Rating Progress">',
+              '<img src="https://cf.vercel.app/api?username=Tr1murta9&theme=dark" width="400" alt="Rating Progress">',
+              new_readme
+          )
+          new_readme = re.sub(
+              r'<img src="[^"]*" width="150" alt="CF Streak">',
+              '<img src="https://cf.vercel.app/streak?username=Tr1murta9" width="150" alt="CF Streak">',
+              new_readme
+          )
+          
+          with open("README.md", "w") as f:
+              f.write(new_readme)
+          
+          print("README updated with external service badges")
+          
+          PYEOF
+
+      - name: Commit and push (README only)
+        run: |
+          git config user.name "github-actions"
+          git config user.email "actions@github.com"
+          git add README.md
+          git commit -m "Update CF stats badges - $(date +'%Y-%m-%d %H:%M')" || echo "No changes"
+          git push
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
