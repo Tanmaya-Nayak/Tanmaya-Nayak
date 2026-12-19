@@ -125,7 +125,7 @@
 ## 🐍 Snake Eating Streak
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Tanmaya-Nayak/Tanmaya-Nayak/output/github-contribution-grid-snake.svg" alt="Snake eating streak" />
+  <img src="https://raw.githubusercontent.com/Tanmaya-Nayak/Tanmaya-Nayak/main/snake.svg" alt="Snake eating streak" width="800" />
 </div>
 
 ---
@@ -163,7 +163,7 @@
 
 | Rating Progress | Activity Heatmap |
 |:---:|:---:|
-| <img src="https://raw.githubusercontent.com/Tanmaya-Nayak/Xstream_Competitive-Programming/main/rating_chart.png" width="400" alt="Rating Progress"> | <img src="https://raw.githubusercontent.com/Tanmaya-Nayak/Xstream_Competitive-Programming/main/heatmap.png" width="600" alt="Activity Heatmap"> |
+| <img src="https://raw.githubusercontent.com/Tanmaya-Nayak/Tanmaya-Nayak/main/rating_chart.png" width="400" alt="Rating Progress"> | <img src="https://raw.githubusercontent.com/Tanmaya-Nayak/Tanmaya-Nayak/main/heatmap.svg" width="600" alt="Activity Heatmap"> |
 
 *Auto-updated every 6 hours via GitHub Actions*
 
