@@ -163,7 +163,7 @@
 
 | Rating Progress | Activity Heatmap |
 |:---:|:---:|
-| <img src="https://raw.githubusercontent.com/Tanmaya-Nayak/Tanmaya-Nayak/main/rating_chart.png" width="400" alt="Rating Progress"> | <img src="https://raw.githubusercontent.com/Tanmaya-Nayak/Tanmaya-Nayak/main/heatmap.svg" width="600" alt="Activity Heatmap"> |
+| <img src="https://cf.vercel.app/api?username=Tr1murta9&theme=dark" width="400" alt="Rating Progress"> | <img src="https://ghchart.rshah.org/Tr1murta9" width="600" alt="Activity Heatmap"> |
 
 *Auto-updated every 6 hours via GitHub Actions*
 
