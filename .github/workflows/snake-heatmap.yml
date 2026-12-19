@@ -2,7 +2,7 @@ name: Generate Snake & Heatmap
 
 on:
   schedule:
-    - cron: '0 2 * * *'
+    - cron: '0 2 * * *'  # Daily at 2 AM UTC
   workflow_dispatch:
 
 permissions:
@@ -17,15 +17,16 @@ jobs:
           token: ${{ secrets.GITHUB_TOKEN }}
           fetch-depth: 0
 
-      - name: Generate Snake Animation
-        uses: Platane/snk@v3
+      - name: Setup Python
+        uses: actions/setup-python@v5
         with:
-          github_user_name: Tr1murta9
-          outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg
+          python-version: '3.11'
 
-      - name: Generate Heatmap and Rating Chart
+      - name: Install dependencies
+        run: |
+          pip install requests pillow matplotlib numpy
+
+      - name: Generate Snake & Heatmap
         run: python .github/scripts/generate_assets.py
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
