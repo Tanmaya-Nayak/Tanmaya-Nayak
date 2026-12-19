@@ -213,17 +213,6 @@
       </ul>
       <p><code>C++17</code> <code>Codeforces</code> <code>GitHub Actions</code></p>
     </td>
-    <td valign="top">
-      <h3>🔬 <a href="https://github.com/Tanmaya-Nayak/QuantLens">QuantLens</a></h3>
-      <p><b>End-to-end backtesting & research platform</b></p>
-      <ul>
-        <li>📊 <b>Event-driven backtester</b> — C++ core, Python API</li>
-        <li>📊 <b>Purged CV & walk-forward</b> — Leakage-free validation</li>
-        <li>📊 <b>Risk metrics</b> — Sharpe, PSR, max DD, VaR, Greeks</li>
-        <li>📊 <b>Execution sim</b> — Slippage, latency, queue position</li>
-      </ul>
-      <p><code>C++20</code> <code>Python</code> <code>nanobind</code> <code>Polars</code> <code>ONNX</code></p>
-    </td>
   </tr>
 </table>
 
