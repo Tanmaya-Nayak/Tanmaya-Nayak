@@ -4,7 +4,7 @@
 -->
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:000000,35:0a192f,70:112d4e,100:1F6FEB&height=260&section=header&text=Sai%20Tanmaya%20Nayak&fontSize=48&fontColor=E6EDF3&fontAlignY=40&desc=Quant%20Developer%20%20%E2%9C%A6%20%20ML%20Engineer%20%20%E2%9C%A6%20%20Systems%20Programmer&descAlignY=60&descSize=17&animation=twinkling&stroke=58A6FF&strokeWidth=1" alt="header" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,20:0a192f,45:0f3460,70:1F6FEB,100:58A6FF&height=300&section=header&text=Sai%20Tanmaya%20Nayak&fontSize=54&fontColor=FFFFFF&animation=twinkling&fontAlignY=36&desc=Quant%20Developer%20%20%E2%9C%A6%20%20ML%20Engineer%20%20%E2%9C%A6%20%20Systems%20Programmer&descAlignY=58&descSize=18&stroke=7CC0FF&strokeWidth=1" alt="header" width="100%"/>
 </div>
 
 <div align="center">
@@ -377,6 +377,6 @@ flowchart LR
 ---
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,40:0a192f,100:1F6FEB&height=130&section=footer&text=Let's%20Build%20Something%20Extraordinary&fontSize=20&fontColor=8B949E&fontAlignY=70&animation=twinkling" width="100%" alt="footer"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,20:0a192f,45:0f3460,70:1F6FEB,100:58A6FF&height=140&section=footer&text=Let's%20Build%20Something%20Extraordinary&fontSize=22&fontColor=A9C7FF&fontAlignY=72&animation=twinkling" width="100%" alt="footer"/>
   <sub>crafted by Tanmaya • stats & heatmap auto-refresh via GitHub Actions</sub>
 </div>
