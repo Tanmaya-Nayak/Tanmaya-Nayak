@@ -392,6 +392,6 @@ flowchart LR
 ---
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,20:0a192f,45:0f3460,70:1F6FEB,100:58A6FF&height=140&section=footer&text=Let's%20Build%20Something%20Extraordinary&fontSize=22&fontColor=A9C7FF&fontAlignY=72&animation=twinkling" width="100%" alt="footer"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,25:050a18,50:0a192f,75:112d4e,100:1a3a5c&height=130&section=footer&text=Let's%20Build%20Something%20Extraordinary&fontSize=20&fontColor=58A6FF&fontAlignY=72&animation=twinkling" width="100%" alt="footer"/>
   <sub>crafted by Tanmaya • stats & heatmap auto-refresh via GitHub Actions</sub>
 </div>
