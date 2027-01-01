@@ -338,16 +338,16 @@ flowchart LR
 
 ---
 
-## 🐍 Contribution Snake
+## 🧊 3D Contribution Graph
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Tanmaya-Nayak/Tanmaya-Nayak/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Tanmaya-Nayak/Tanmaya-Nayak/output/github-snake.svg" />
-    <img alt="github contribution snake animation" src="https://raw.githubusercontent.com/Tanmaya-Nayak/Tanmaya-Nayak/output/github-snake-dark.svg" width="95%" />
+    <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-rainbow.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-night-rainbow.svg" />
+    <img alt="3D contribution graph" src="./profile-3d-contrib/profile-night-rainbow.svg" width="95%" />
   </picture>
   <br/>
-  <sub>Generated daily by GitHub Actions from real contributions.</sub>
+  <sub>Auto-geneated 3D contribution city (black/night theme) via GitHub Actions.</sub>
 </div>
 
 ---
@@ -393,5 +393,5 @@ flowchart LR
 
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,25:050a18,50:0a192f,75:112d4e,100:1a3a5c&height=130&section=footer&text=Let's%20Build%20Something%20Extraordinary&fontSize=20&fontColor=58A6FF&fontAlignY=72&animation=twinkling" width="100%" alt="footer"/>
-  <sub>crafted by Tanmaya • stats & heatmap auto-refresh via GitHub Actions</sub>
+  <sub>crafted by Tanmaya • stats, 3D graph & heatmap auto-refresh via GitHub Actions</sub>
 </div>
