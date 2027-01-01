@@ -52,11 +52,7 @@
 <br/>
 
 <div align="center">
-  <br/>
-  <em>“There’s no such thing as natural brilliance — only the quiet obsession to outwork, outlast, and refuse to lose when no one is watching.”</em>
-  <br/><br/>
-  <sub>— <b>Sai Tanmaya Nayak</b></sub>
-  <br/>
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=There%E2%80%99s%20no%20such%20thing%20as%20natural%20brilliance%20%E2%80%94%20only%20the%20quiet%20obsession%20to%20outwork%2C%20outlast%2C%20and%20refuse%20to%20lose%20when%20no%20one%20is%20watching.&author=Sai%20Tanmaya%20Nayak" alt="quote" width="78%"/>
 </div>
 
 <br/>
