@@ -4,23 +4,44 @@
 -->
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0f2a4a,100:1F6FEB&height=220&section=header&text=Sai%20Tanmaya%20Nayak&fontSize=42&fontColor=E6EDF3&fontAlignY=38&desc=Quant%20Developer%20%E2%80%A2%20ML%20Engineer%20%E2%80%A2%20Systems%20Programmer&descAlignY=58&descSize=16&animation=fadeIn" alt="header" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:000000,35:0a192f,70:112d4e,100:1F6FEB&height=260&section=header&text=Sai%20Tanmaya%20Nayak&fontSize=48&fontColor=E6EDF3&fontAlignY=40&desc=Quant%20Developer%20%20%E2%9C%A6%20%20ML%20Engineer%20%20%E2%9C%A6%20%20Systems%20Programmer&descAlignY=60&descSize=17&animation=twinkling&stroke=58A6FF&strokeWidth=1" alt="header" width="100%"/>
 </div>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2600&pause=900&color=58A6FF&center=true&vCenter=true&width=780&lines=Low-latency+C%2B%2B+for+quantitative+finance;ML+systems+that+are+measurable%2C+not+magical;From+orderbook+events+to+production-grade+research+pipelines;Consistency+%3E+Intensity+%E2%80%94+one+solid+rep+every+day" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2400&pause=700&color=58A6FF&center=true&vCenter=true&width=860&height=45&lines=%E2%9A%A1+Low-latency+C%2B%2B+for+quantitative+finance;%F0%9F%A7%A0+ML+systems+that+are+measurable%2C+not+magical;%F0%9F%93%88+From+orderbook+events+%E2%86%92+production-grade+pipelines;%F0%9F%94%AC+Measure.+Build.+Profile.+Ship.;%F0%9F%8E%AF+Consistency+%3E+Intensity+%E2%80%94+one+solid+rep+every+day" alt="Typing SVG" />
+</div>
+
+<div align="center">
+  <img src="https://img.shields.io/badge/Focus-Low--Latency%20Systems-0d1117?style=flat-square&labelColor=1F6FEB&color=0d1117" />
+  <img src="https://img.shields.io/badge/Focus-Quant%20Research-0d1117?style=flat-square&labelColor=1F6FEB&color=0d1117" />
+  <img src="https://img.shields.io/badge/Focus-ML%20Infrastructure-0d1117?style=flat-square&labelColor=1F6FEB&color=0d1117" />
+  <img src="https://img.shields.io/badge/Mindset-Ship%20%3E%20Hype-0d1117?style=flat-square&labelColor=238636&color=0d1117" />
 </div>
 
 <div align="center">
   <a href="https://github.com/Tanmaya-Nayak"><img src="https://img.shields.io/badge/GitHub-Tanmaya--Nayak-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
   <a href="https://codeforces.com/profile/Tr1murta9"><img src="https://img.shields.io/badge/Codeforces-Tr1murta9-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces"/></a>
-  <a href="https://linkedin.com/in/tanmaya-nayak"><img src="https://img.shields.io/badge/LinkedIn-tanmaya--nayak-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://www.linkedin.com/in/sai-tanmaya-nayak-836503302/"><img src="https://img.shields.io/badge/LinkedIn-Sai%20Tanmaya%20Nayak-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <img src="https://komarev.com/ghpvc/?username=Tanmaya-Nayak&style=for-the-badge&color=1F6FEB&label=PROFILE+VIEWS" alt="Profile views"/>
 </div>
 
 <br/>
 
-> *"Build systems that are fast, correct, and observable — in that order."*
+<div align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=Build%20systems%20that%20are%20fast%2C%20correct%2C%20and%20observable%20%E2%80%94%20in%20that%20order.&author=Tanmaya" alt="quote" width="78%"/>
+</div>
+
+<br/>
+
+<table align="center">
+  <tr>
+    <td align="center"><b>🏎️ Latency<br/>obsessed</b></td>
+    <td align="center"><b>📐 Math +<br/>Systems</b></td>
+    <td align="center"><b>🔬 Research<br/>that ships</b></td>
+    <td align="center"><b>🧪 Measured,<br/>not guessed</b></td>
+    <td align="center"><b>⚙️ Reproducible<br/>by default</b></td>
+  </tr>
+</table>
 
 ---
 
@@ -45,11 +66,35 @@ struct Tanmaya {
 };
 ```
 
-- 🔭 **Building:** low-latency C++ components and a research-to-production Python quant stack
-- 🧠 **Interested in:** market microstructure, stochastic calculus, ML systems, performance engineering
-- 🧩 **Practicing:** Codeforces (quant-relevant DSA) — handle **Tr1murta9**
-- 🌱 **Currently learning:** CUDA, Rust, and deeper C++ systems internals
-- 🤝 **Open to:** quant/dev-tooling collaborations and interesting engineering problems
+```yaml
+name: Sai Tanmaya Nayak
+located_in: India
+current_role: B.Tech CSE (AI & ML) — 3rd Year
+building:
+  - "Quant-Cpp-Engine   : lock-free orderbook, stochastic calculus, AAD Greeks"
+  - "Quant-Python-Stack : purged CV, triple-barrier, Kelly sizing, ONNX"
+learning: [CUDA, Rust, Market Microstructure, Deep C++ internals]
+practicing: "Codeforces (Tr1murta9) — quant-relevant DSA"
+open_to: "Quant systems, C++/Python tooling, and ML infrastructure collabs"
+motto: "Consistency > Intensity. One solid rep every day."
+```
+
+---
+
+## 📡 Live signal
+
+<div align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Tanmaya-Nayak&theme=tokyonight" width="95%" alt="Profile details"/>
+</div>
+
+<div align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Tanmaya-Nayak&theme=tokyonight" height="170" alt="Stats"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Tanmaya-Nayak&theme=tokyonight&utcOffset=5.5" height="170" alt="Productive time"/>
+</div>
+<div align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Tanmaya-Nayak&theme=tokyonight" height="170" alt="Repos per language"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Tanmaya-Nayak&theme=tokyonight" height="170" alt="Most commit language"/>
+</div>
 
 ---
 
@@ -236,6 +281,30 @@ struct Tanmaya {
 
 ---
 
+## 🏗️ System I like to build
+
+```mermaid
+flowchart LR
+    A[Market / Raw Data] --> B[Research & Features]
+    B --> C[Validation\nPurged CV · Walk-forward]
+    C --> D[Model / Signal]
+    D --> E[C++ Execution Core\nLock-free · Low-latency]
+    E --> F[Risk & Monitoring]
+    F --> G[Feedback Loop]
+    G --> B
+    style A fill:#0d1117,stroke:#58A6FF,color:#c9d1d9
+    style B fill:#0d1117,stroke:#58A6FF,color:#c9d1d9
+    style C fill:#0d1117,stroke:#58A6FF,color:#c9d1d9
+    style D fill:#0d1117,stroke:#58A6FF,color:#c9d1d9
+    style E fill:#161b22,stroke:#1F6FEB,color:#58A6FF
+    style F fill:#0d1117,stroke:#58A6FF,color:#c9d1d9
+    style G fill:#0d1117,stroke:#58A6FF,color:#c9d1d9
+```
+
+<div align="center"><sub>Research → validated signal → fast execution → measured feedback.</sub></div>
+
+---
+
 ## 🐍 Contribution Snake
 
 <div align="center">
@@ -272,7 +341,7 @@ struct Tanmaya {
   <a href="https://github.com/Tanmaya-Nayak">
     <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" alt="Follow on GitHub"/>
   </a>
-  <a href="https://linkedin.com/in/tanmaya-nayak">
+  <a href="https://www.linkedin.com/in/sai-tanmaya-nayak-836503302/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="Connect on LinkedIn"/>
   </a>
   <a href="https://codeforces.com/profile/Tr1murta9">
@@ -282,14 +351,14 @@ struct Tanmaya {
 
 <div align="center">
   <br/>
-  <i>Open to collaborating on quant systems, C++/Python tooling, and ML infrastructure.</i>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Let's+build+something+fast%2C+correct%2C+and+real.;Open+to+quant+systems+%2B+ML+infra+collaborations." alt="closing" />
   <br/><br/>
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="dev quote" width="70%"/>
+  <i>⚡ "The edge is in the engineering."</i>
 </div>
 
 ---
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1F6FEB,50:0f2a4a,100:0d1117&height=120&section=footer" width="100%" alt="footer"/>
-  <sub>Built by Tanmaya • auto-refreshed stats/heatmap via GitHub Actions</sub>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,40:0a192f,100:1F6FEB&height=130&section=footer&text=Let's%20Build%20Something%20Extraordinary&fontSize=20&fontColor=8B949E&fontAlignY=70&animation=twinkling" width="100%" alt="footer"/>
+  <sub>crafted by Tanmaya • stats & heatmap auto-refresh via GitHub Actions</sub>
 </div>
