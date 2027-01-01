@@ -19,6 +19,15 @@
 </div>
 
 <div align="center">
+  <img src="https://img.shields.io/badge/OS-Arch_Linux-1793D1?style=flat-square&logo=archlinux&logoColor=white" />
+  <img src="https://img.shields.io/badge/WM-Hyprland-58E1FF?style=flat-square&logo=hyprland&logoColor=black" />
+  <img src="https://img.shields.io/badge/Display-Wayland-FFBC00?style=flat-square&logo=wayland&logoColor=black" />
+  <img src="https://img.shields.io/badge/Containers-Podman-892CA0?style=flat-square&logo=podman&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python_env-uv-DE5FE9?style=flat-square&logo=uv&logoColor=white" />
+  <img src="https://img.shields.io/badge/Editor-Neovim-57A143?style=flat-square&logo=neovim&logoColor=white" />
+</div>
+
+<div align="center">
   <a href="https://github.com/Tanmaya-Nayak"><img src="https://img.shields.io/badge/GitHub-Tanmaya--Nayak-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
   <a href="https://codeforces.com/profile/Tr1murta9"><img src="https://img.shields.io/badge/Codeforces-Tr1murta9-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces"/></a>
   <a href="https://www.linkedin.com/in/sai-tanmaya-nayak-836503302/"><img src="https://img.shields.io/badge/LinkedIn-Sai%20Tanmaya%20Nayak-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
@@ -130,13 +139,21 @@ motto: "Consistency > Intensity. One solid rep every day."
 <div align="center">
 
 ### Core languages
-<img src="https://skillicons.dev/icons?i=cpp,c,python,rust,linux,bash&perline=6" alt="Core languages" />
+<img src="https://skillicons.dev/icons?i=cpp,c,python,rust,bash&perline=8" alt="Core languages" />
 
 ### ML / Data / Infra
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,docker,kubernetes,githubactions&perline=6" alt="ML and infra" />
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,docker,kubernetes,githubactions&perline=8" alt="ML and infra" />
 
 ### Tools I actually use
-<img src="https://skillicons.dev/icons?i=git,cmake,vim,neovim,github,vscode&perline=6" alt="Tools" />
+<img src="https://skillicons.dev/icons?i=git,cmake,vim,neovim,github,vscode&perline=8" alt="Tools" />
+
+### Linux / Desktop / Dev environment
+<img src="https://skillicons.dev/icons?i=arch,linux,neovim&perline=8" alt="Linux and desktop" />
+<br/>
+<img src="https://cdn.simpleicons.org/wayland/FFBC00" height="48" alt="Wayland" />&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/hyprland/58E1FF" height="48" alt="Hyprland" />&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/podman/892CA0" height="48" alt="Podman" />&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/uv/DE5FE9" height="48" alt="uv" />
 
 </div>
 
@@ -148,7 +165,8 @@ motto: "Consistency > Intensity. One solid rep every day."
 |:--|:--|
 | **C++ systems** | C++20 · STL · Eigen · Boost · CMake · nanobind · ASan/TSan · GoogleTest |
 | **Quant / ML** | NumPy · Polars · PyTorch · XGBoost/LightGBM · ONNX · MLflow · DVC |
-| **Infra & Ops** | Linux · uv · Podman/Docker · Kubernetes · gRPC · Prometheus · Grafana |
+| **Infra & Ops** | Arch Linux · uv · Podman (rootless containers) · Docker · Kubernetes · gRPC · Prometheus · Grafana |
+| **Desktop / Workflow** | Hyprland (Wayland) · Neovim · tmux · GitHub Actions · Linux-first workflow |
 | **Learning now** | CUDA · Rust async/runtime internals · deeper market-microstructure modeling |
 
 </div>
