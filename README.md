@@ -52,7 +52,11 @@
 <br/>
 
 <div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=There%27s%20no%20one%20who%27s%20truly%20brilliant.%20You%20just%20have%20to%20be%20obsessed%20enough%20to%20make%20it%20through.&author=Sai%20Tanmaya%20Nayak" alt="quote" width="78%"/>
+  <br/>
+  <em>“There’s no such thing as natural brilliance — only the quiet obsession to outwork, outlast, and refuse to lose when no one is watching.”</em>
+  <br/><br/>
+  <sub>— <b>Sai Tanmaya Nayak</b></sub>
+  <br/>
 </div>
 
 <br/>
