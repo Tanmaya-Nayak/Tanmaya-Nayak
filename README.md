@@ -52,7 +52,7 @@
 <br/>
 
 <div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=Build%20systems%20that%20are%20fast%2C%20correct%2C%20and%20observable%20%E2%80%94%20in%20that%20order.&author=Tanmaya" alt="quote" width="78%"/>
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=There%27s%20no%20one%20who%27s%20truly%20brilliant.%20You%20just%20have%20to%20be%20obsessed%20enough%20to%20make%20it%20through.&author=Sai%20Tanmaya%20Nayak" alt="quote" width="78%"/>
 </div>
 
 <br/>
