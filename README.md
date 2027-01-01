@@ -4,16 +4,12 @@
 -->
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,20:0a192f,45:0f3460,70:1F6FEB,100:58A6FF&height=300&section=header&text=Sai%20Tanmaya%20Nayak&fontSize=54&fontColor=FFFFFF&animation=twinkling&fontAlignY=36&desc=Quant%20Developer%20%20%E2%9C%A6%20%20ML%20Engineer%20%20%E2%9C%A6%20%20Systems%20Programmer&descAlignY=58&descSize=18&stroke=7CC0FF&strokeWidth=1" alt="header" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:000000,25:050a18,50:0a192f,75:112d4e,100:1a3a5c&height=280&section=header&text=Sai%20Tanmaya%20Nayak&fontSize=56&fontColor=58A6FF&animation=fadeIn&fontAlignY=38&desc=Quant%20Developer%20%20%E2%9C%A6%20%20ML%20Engineer%20%20%E2%9C%A6%20%20Systems%20Programmer&descAlignY=60&descSize=18&stroke=58A6FF&strokeWidth=1.5" alt="header" width="100%"/>
 </div>
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:58A6FF,100:0d1117&height=2&section=header" width="100%" />
 </p>
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=7CC0FF&text=SAI%20TANMAYA%20NAYAK&height=90&fontSize=42&desc=%E2%96%B8%20quant%20dev%20%20%E2%80%A2%20%20ml%20engineer%20%20%E2%80%A2%20%20systems%20programmer%20%E2%97%82&descAlignY=82&descSize=15&animation=fadeIn" alt="Sai Tanmaya Nayak signature" width="72%" />
-</div>
 
 <div align="center">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2400&pause=700&color=58A6FF&center=true&vCenter=true&width=860&height=45&lines=%E2%9A%A1+Low-latency+C%2B%2B+for+quantitative+finance;%F0%9F%A7%A0+ML+systems+that+are+measurable%2C+not+magical;%F0%9F%93%88+From+orderbook+events+%E2%86%92+production-grade+pipelines;%F0%9F%94%AC+Measure.+Build.+Profile.+Ship.;%F0%9F%8E%AF+Consistency+%3E+Intensity+%E2%80%94+one+solid+rep+every+day" alt="Typing SVG" />
